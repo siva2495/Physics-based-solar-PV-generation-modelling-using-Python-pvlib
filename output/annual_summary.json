@@ -1,0 +1,15 @@
+{
+  "weather_source": "pvgis_tmy",
+  "pvlib_version": "0.16.1",
+  "site": {
+    "latitude": 26.24,
+    "longitude": 71.74,
+    "altitude_m": 263,
+    "timezone": "Asia/Kolkata"
+  },
+  "dc_capacity_mw": 201.011,
+  "ac_capacity_mw": 149.6,
+  "weather_intervals": 8760,
+  "annual_generation_mwh": 403440.81162766926,
+  "annual_generation_gwh": 403.44081162766923
+}

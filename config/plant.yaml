@@ -1,0 +1,41 @@
+site:
+  latitude: 26.24
+  longitude: 71.74
+  altitude_m: 263
+  timezone: Asia/Kolkata
+
+system:
+  dc_capacity_mw: 201.011
+  ac_capacity_mw: 149.6
+  tilt_deg: 21.0
+  azimuth_deg: 180.0
+  albedo: 0.243
+
+  bifaciality: 0.80
+  ground_coverage_ratio: 0.602
+  row_pitch_m: 8.0
+  mounting_height_m: 1.0
+  rear_shading_loss: 0.005
+  rear_mismatch_loss: 0.10
+
+  module_temperature_coefficient_per_c: -0.00035
+  module_efficiency: 0.226
+  temperature_u_c: 29.0
+  temperature_u_v: 0.0
+  inverter_efficiency: 0.98
+
+  soiling_loss: 0.01
+  lid_loss: 0.01
+  module_mismatch_loss: 0.005
+  string_mismatch_loss: 0.002
+  dc_wiring_loss: 0.02
+  ac_wiring_loss: 0.0
+  availability_loss: 0.01
+
+weather:
+  source: pvgis_tmy
+  use_horizon: false
+  timeout_seconds: 30
+
+output:
+  directory: output
